@@ -88,7 +88,7 @@ result = client.generate_image(html="<h1>Hello</h1>", width=800)
 |---|---|
 | Website | [rendshot.ai](https://rendshot.ai) |
 | Documentation | [docs.rendshot.ai](https://docs.rendshot.ai) |
-| API Reference | [rendshot.ai/api-docs](https://rendshot.ai/api-docs) |
+| API Reference | [docs.rendshot.ai/docs/api-reference](https://docs.rendshot.ai/docs/api-reference) |
 | npm | [@rendshot/sdk](https://www.npmjs.com/package/@rendshot/sdk) |
 | PyPI | [rendshot](https://pypi.org/project/rendshot/) |
 
